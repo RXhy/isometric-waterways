@@ -206,13 +206,22 @@ func _process(_delta: float) -> void:
 			# Parameter kedua mengirimkan arah aliran dari water_sim.
 			facilities[c]["node"].set_power(maxf(kincir_power(c), world.water.pump_power(c)), kincir_facing(c))
 
-## Arah hadap kincir: bagian belakang menghadap petak tetangga yang paling tinggi
-## (air dialirkan ke dataran tinggi). 0:TL 1:TR 2:BL 3:BR. Kalau tidak ada yang lebih tinggi, ikut arah aliran.
+## Arah hadap kincir: bagian belakang menempel ke kanal/sungai yang dipompanya (tetangga berair
+## 1..kincir_max_lift tingkat lebih tinggi). Kalau tidak ada, ke tetangga paling tinggi; kalau tidak ada
+## yang lebih tinggi, ikut arah aliran. 0:TL 1:TR 2:BL 3:BR.
 func kincir_facing(c: Vector2i) -> int:
 	var sides := [TileSet.CELL_NEIGHBOR_TOP_LEFT_SIDE, TileSet.CELL_NEIGHBOR_TOP_RIGHT_SIDE,
 		TileSet.CELL_NEIGHBOR_BOTTOM_LEFT_SIDE, TileSet.CELL_NEIGHBOR_BOTTOM_RIGHT_SIDE]
+	var here: int = world.get_elev(c)
+	# 1) tujuan pompa: kanal/sungai yang lebih tinggi (tidak peduli sedang penuh atau tidak, supaya tidak berganti arah)
+	for i in 4:
+		var n: Vector2i = world.world.get_neighbor_cell(c, sides[i])
+		var dh: int = world.get_elev(n) - here
+		if world.grid_data.has(n) and dh >= 1 and dh <= kincir_max_lift and world.water.is_channel(n):
+			return 3 - i if kincir_face_invert else i
+	# 2) tetangga paling tinggi (misal tebing yang belum digali)
 	var best := -1
-	var best_h: int = world.get_elev(c)
+	var best_h: int = here
 	for i in 4:
 		var n: Vector2i = world.world.get_neighbor_cell(c, sides[i])
 		if world.grid_data.has(n) and world.get_elev(n) > best_h:

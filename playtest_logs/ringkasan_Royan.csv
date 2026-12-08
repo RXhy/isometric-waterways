@@ -1,2 +1,6 @@
 sesi,penguji,versi,param_id,seed,hasil,sebab,hari,detik_game,poin,target,hancur,kincir_terpasang,detik_aksi_pertama,hari_terancam_pertama,detik_terancam_pertama,detik_hancur_pertama,detik_target_tercapai,total_gali,total_ratakan,total_timbun,total_pasang_fasilitas,total_drag,jeda_total_detik,cepat2x_total_detik,menu_total_detik,gagal_spawn_total,survei_tegang,survei_adil,saran,file_log
 2026-10-16_09-23-45,Royan,core-gameplay@3cabc73,082443b1,525182,KALAH,waktu,45,1350.0,0,5000,0,0,3.8,2,30.7,,,8,5,0,0,2,0.0,0.0,0.0,0,,,,sesi_2026-10-16_09-23-45_Royan.csv
+2026-11-15_09-49-05,Royan,core-gameplay@922e8e9,ae56ebe7,72068,KALAH,kuota,17,490.0,277,3500,9,1,35.9,1,24.0,40.0,,24,1,3,2,4,0.0,0.0,0.0,0,,,,sesi_2026-11-15_09-49-05_Royan.csv
+2026-11-15_10-43-53,Royan,core-gameplay@922e8e9,30acfa44,827228,KALAH,kuota,25,730.0,1290,3500,9,0,10.4,1,16.8,28.0,,89,0,9,0,33,0.0,0.0,0.0,0,,,,sesi_2026-11-15_10-43-53_Royan.csv
+2026-11-15_13-55-39,Royan,core-gameplay@922e8e9,0795894f,617396,KALAH,kuota,20,580.0,493,3500,9,2,19.1,1,16.8,28.0,,32,0,0,3,5,0.0,0.0,6.7,0,,,,sesi_2026-11-15_13-55-39_Royan.csv
+2026-11-15_14-55-29,Royan,core-gameplay@922e8e9,1e708816,199716,MENANG,waktu,45,1350.0,7991,3500,3,15,3.7,12,346.8,370.9,921.6,131,22,2,39,52,0.0,0.0,0.0,0,,,,sesi_2026-11-15_14-55-29_Royan.csv

@@ -1,0 +1,37 @@
+# WATERWAYS playtest | sesi 2026-11-15_13-55-39 | penguji Royan | versi core-gameplay@922e8e9 | seed 617396 | param_id 0795894f
+# PARAM | day_length=30.0; target_days=45; damage_quota=8; shovel_per_day=40; max_drag_length=40; target_points=3500; star2_points=5000; star3_points=8500; supplied_per_second=0.2; day_bonus_per_building=4; day_bonus_min_supplied=0.5; bridge_bonus_per_day=1; start_stock=[1, 0, 1, 1]; stock_per_forecast=[1, 0, 1, 1]; kincir_full_flux=0.1; kincir_points_per_second=0.25; bridges_start=1; bridges_per_day=1; buildings_first_day=2; spawn_rate_start=0.6; spawn_rate_end=1.2; expansion_steps=4; expand_every_days=9; farm_chance=0.35; min_building_spacing=3; min_water_distance=3; max_water_distance_start=6; max_water_distance_end=12; max_water_rumah=40.0; max_water_ladang=28.0; flood_limit=6.0; schedule=CCCCCHCCHCKCHCKCKCCCKCCKCCCCCHCHCCHKCCHCCKHKK; rain_surge=0.35; drought_severity_start=0.3; drought_severity_step=0.05; drought_severity_max=0.8; drought_ramp_time=20.0; drought_small_body=15; drought_small_mult=1.5; flow_k=0.2; channel_depth=0.5; source_rate=1.5; canal_evaporation=0.01; land_absorb=0.08; spillway_crest=0.3; wet_threshold=0.06; flood_threshold=0.1
+jenis,hari,detik_game,jam_nyata,cuaca,tingkat_kemarau,poin_total,poin_hari_ini,poin_bangunan,poin_kincir,poin_bonus,poin_jembatan,bangunan_total,hidup,terancam,hancur,sekop_terpakai_hari_ini,sekop_sisa,kanal_digali,persen_kanal_berair,stok_bor,stok_bendungan,stok_spillway,stok_kincir,terpasang_bor,terpasang_bendungan,terpasang_spillway,terpasang_kincir,jembatan,aksi_gali,aksi_ratakan_turun,aksi_ratakan_naik,aksi_timbun,pasang_fasilitas,bongkar_fasilitas,pasang_jembatan,lepas_jembatan,drag,detik_bangunan_terancam,bangunan_pernah_terancam,persen_waktu_teraliri,banjir_maks_petak,persen_sumber_kering_maks,putaran_kincir_rata,jeda_detik,cepat2x_detik,menu_detik,gagal_spawn,keterangan
+PERTAMA,1,16.8,13:55:58,Cloudy,0,0,0,0,0,0,0,2,1,1,0,0,15,0,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0.0,1,0,7,0,0,0.0,0.0,0.0,0,"bangunan pertama terancam di (38, 98)"
+PERTAMA,1,19.1,13:56:00,Cloudy,0,0,0,0,0,0,0,2,1,1,0,1,14,0,0,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,2.3,1,0,7,0,0,0.0,0.0,0.0,0,aksi pertama pemain (gali)
+PERTAMA,1,28.0,13:56:10,Cloudy,0,1,1,1,0,0,0,2,1,0,1,3,12,3,100,1,0,1,1,0,0,0,0,0,3,0,0,0,0,0,0,0,0,11.2,1,9,7,0,0,0.0,0.0,0.0,0,bangunan pertama hancur
+HANCUR,1,28.0,13:56:10,Cloudy,0,1,1,1,0,0,0,2,1,0,1,3,12,3,100,1,0,1,1,0,0,0,0,0,3,0,0,0,0,0,0,0,0,11.2,1,9,7,0,0,0.0,0.0,0.0,0,"Farm kekeringan di (38, 98)"
+AKHIR_HARI,1,30.0,13:56:11,Cloudy,0,1,1,1,0,0,0,2,1,0,1,3,12,3,100,1,0,1,1,0,0,0,0,0,3,0,0,0,0,0,0,0,0,11.2,1,12,7,0,0,0.0,0.0,0.0,0,
+AKHIR_HARI,2,60.0,13:56:41,Cloudy,0,11,10,7,0,4,0,2,1,0,1,8,7,11,100,1,0,1,1,0,0,0,0,0,8,0,0,0,0,0,0,0,0,0.0,0,100,7,0,0,0.0,0.0,0.0,0,
+AKHIR_HARI,3,90.0,13:57:12,Cloudy,0,21,10,13,0,8,0,3,1,1,1,1,14,13,92,1,0,1,1,0,0,0,0,1,1,0,0,0,0,0,1,0,0,6.0,1,50,7,0,0,0.0,0.0,0.0,0,
+HANCUR,4,100.0,13:57:21,Cloudy,0,23,1,15,0,8,0,3,1,0,2,0,0,14,92,2,0,1,2,0,0,0,0,2,0,0,0,0,0,0,1,0,0,10.0,1,50,7,0,0,0.0,0.0,0.0,0,"House kekeringan di (35, 119)"
+AKHIR_HARI,4,120.0,13:57:42,Cloudy,0,32,10,19,0,12,1,3,1,0,2,0,0,14,92,2,0,1,2,0,0,0,0,2,0,0,0,0,0,0,1,0,0,10.0,1,75,7,0,0,0.0,0.0,0.0,0,
+HANCUR,5,148.0,13:58:10,Cloudy,0,38,5,25,0,12,1,4,1,0,3,7,8,21,95,1,0,1,2,1,0,0,0,2,7,0,0,0,1,0,0,0,1,11.2,1,50,7,0,0,0.0,0.0,0.0,0,"Farm kekeringan di (33, 119)"
+AKHIR_HARI,5,150.0,13:58:12,Cloudy,0,43,10,25,0,16,2,4,1,0,3,10,5,24,95,1,0,1,2,1,0,0,0,2,10,0,0,0,1,0,0,0,2,11.2,1,51,7,0,0,0.0,0.0,0.0,0,
+AKHIR_HARI,6,180.0,13:58:42,Heavy Rain,0,54,11,31,0,20,3,5,2,0,3,1,0,25,96,1,0,2,1,1,0,0,1,2,1,0,0,0,1,0,0,0,0,0.0,0,100,206,0,0.04,0.0,0.0,0.0,0,
+AKHIR_HARI,7,210.0,13:59:12,Cloudy,0,65,11,37,0,24,4,5,1,1,3,0,0,25,96,2,0,2,2,1,0,0,1,2,0,0,0,0,0,0,0,0,0,6.0,1,50,69,0,0.00,0.0,0.0,0.0,0,
+HANCUR,8,220.0,13:59:22,Cloudy,0,69,3,41,0,24,4,6,2,0,4,0,0,25,96,2,0,2,1,1,0,0,2,2,0,0,0,0,1,0,0,0,0,10.0,1,66,7,0,0.00,0.0,0.0,0.0,0,"House kekeringan di (32, 118)"
+AKHIR_HARI,8,240.0,13:59:42,Cloudy,0,86,21,49,0,32,5,6,2,0,4,0,0,25,96,2,0,2,1,1,0,0,2,2,0,0,0,0,1,0,0,0,0,10.0,1,85,7,0,0.00,0.0,0.0,0.0,0,
+AKHIR_HARI,9,270.0,14:00:12,Heavy Rain,0,115,28,61,7,40,6,7,3,0,4,0,0,25,96,2,0,2,1,1,0,0,2,2,0,0,0,0,0,0,0,0,0,0.0,0,100,205,0,0.50,0.0,0.0,0.0,0,
+EKSPANSI,10,270.0,14:00:12,Heavy Rain,0,115,0,61,7,40,6,7,3,0,4,0,0,25,96,3,0,2,2,1,0,0,2,2,0,0,0,0,0,0,0,0,0,0.0,0,100,0,0,0,0.0,0.0,0.0,0,lahan tahap 1: jari-jari 11
+AKHIR_HARI,10,300.0,14:00:43,Cloudy,0,136,21,73,8,48,7,8,2,2,4,0,0,25,96,3,0,2,2,1,0,0,2,2,0,0,0,0,0,0,0,0,0,12.0,2,49,197,0,0.04,0.0,0.0,0.0,0,
+HANCUR,11,310.0,14:00:53,Drought,1,140,4,77,8,48,7,8,2,1,5,0,0,25,96,3,0,3,2,1,0,0,2,2,0,0,0,0,0,0,0,0,0,20.0,2,50,7,1,0.00,0.0,0.0,0.0,0,"House kekeringan di (40, 98)"
+HANCUR,11,310.0,14:00:53,Drought,1,140,4,77,8,48,7,8,2,0,6,0,0,25,96,3,0,3,2,1,0,0,2,2,0,0,0,0,0,0,0,0,0,20.0,2,50,7,1,0.00,0.0,0.0,0.0,0,"House kekeringan di (49, 110)"
+AKHIR_HARI,11,330.0,14:01:13,Drought,1,157,21,85,8,56,8,8,2,0,6,0,0,25,96,3,0,3,2,1,0,0,2,2,0,0,0,0,0,0,0,0,0,20.0,2,74,7,1,0.00,0.0,0.0,0.0,0,
+AKHIR_HARI,12,360.0,14:01:43,Cloudy,0,178,21,97,8,64,9,9,2,1,6,0,0,25,96,3,0,3,2,1,0,0,2,2,0,0,0,0,0,0,0,0,0,6.0,1,66,7,1,0.01,0.0,0.0,0.0,0,
+AKHIR_HARI,13,390.0,14:02:14,Heavy Rain,0,209,30,110,15,72,11,10,4,0,6,4,11,30,96,4,0,3,3,1,0,0,2,3,4,0,0,0,0,0,1,0,1,1.6,1,100,205,0,0.50,0.0,0.0,0.0,0,
+AKHIR_HARI,14,420.0,14:02:44,Cloudy,0,242,32,128,16,84,13,11,3,2,6,0,15,30,96,4,0,3,3,1,0,0,2,3,0,0,0,0,0,0,0,0,0,12.1,2,59,177,0,0.04,0.0,0.0,0.0,0,
+HANCUR,15,429.9,14:02:54,Drought,2,248,5,134,16,84,13,11,3,1,7,0,15,30,96,4,0,3,3,1,0,0,2,3,0,0,0,0,0,0,0,0,0,19.8,2,60,7,1,0.00,0.0,0.0,0.0,0,"House kekeringan di (46, 120)"
+HANCUR,15,429.9,14:02:54,Drought,2,248,5,134,16,84,13,11,3,0,8,0,15,30,96,4,0,3,3,1,0,0,2,3,0,0,0,0,0,0,0,0,0,19.8,2,60,7,1,0.00,0.0,0.0,0.0,0,"House kekeringan di (48, 116)"
+AKHIR_HARI,15,450.0,14:03:14,Drought,2,274,32,146,16,96,15,11,3,0,8,0,15,30,96,4,0,3,3,1,0,0,2,3,0,0,0,0,0,0,0,0,0,19.8,2,81,7,1,0.00,0.0,0.0,0.0,0,
+AKHIR_HARI,16,480.0,14:03:44,Cloudy,0,316,42,170,16,112,17,12,4,0,8,0,15,30,96,5,0,4,4,1,0,0,2,3,0,0,0,0,0,0,0,0,0,0.0,0,100,7,1,0.01,0.0,0.0,0.0,0,
+AKHIR_HARI,17,510.0,14:04:14,Drought,3,360,43,195,16,128,20,13,5,0,8,3,12,34,97,5,0,4,4,1,0,0,2,4,3,0,0,0,0,0,1,0,1,3.2,1,82,7,1,0.00,0.0,0.0,0.0,0,
+AKHIR_HARI,18,540.0,14:04:44,Cloudy,0,417,57,228,16,148,24,14,6,0,8,2,13,37,97,5,0,4,4,1,0,0,2,5,2,0,0,0,0,0,1,0,1,0.0,0,91,7,1,0.01,0.0,0.0,0.0,0,
+EKSPANSI,19,540.0,14:04:44,Cloudy,0,417,0,228,16,148,24,14,6,0,8,0,15,37,97,6,0,4,5,1,0,0,2,5,0,0,0,0,0,0,0,0,0,0.0,0,100,0,0,0,0.0,0.0,0.0,0,lahan tahap 2: jari-jari 12
+AKHIR_HARI,19,570.0,14:05:21,Cloudy,0,481,64,264,16,172,28,15,6,1,8,0,15,37,97,6,0,4,5,1,0,0,2,5,0,0,0,0,0,0,0,0,0,6.0,1,85,7,0,0.01,0.0,0.0,6.7,0,
+HANCUR,20,580.0,14:05:31,Cloudy,0,493,12,276,16,172,28,15,6,0,9,0,15,37,97,6,0,4,5,1,0,0,2,5,0,0,0,0,0,0,0,0,0,10.0,1,85,7,0,0.01,0.0,0.0,0.0,0,"House kekeringan di (42, 123)"
+AKHIR,20,580.0,14:05:31,Cloudy,0,493,12,276,16,172,28,15,6,0,9,0,15,37,97,6,0,4,5,1,0,0,2,5,0,0,0,0,0,0,0,0,0,10.0,1,85,7,0,0.01,0.0,0.0,0.0,0,KALAH kuota

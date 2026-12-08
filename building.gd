@@ -13,10 +13,16 @@ const THREAT_RATIO := 0.4   # di bawah 40% cadangan air -> Terancam
 const REFILL_RATE := 4.0    # isi ulang 4x lebih cepat daripada berkurangnya
 
 @export var flood_limit: float = 6.0  ## detik tergenang banjir sampai bangunan tenggelam
-## Sprite rumah (assets/placeholder/building.png, 8 frame) dan ladang (farm.png, 8 frame): satu varian dipakai.
-## Rumah: frame `house_frame` = pintu menghadap kanan-bawah; dibalik (flip) untuk menghadap kiri-bawah.
-@export var house_frame: int = 1
-@export var farm_frame: int = 4
+## Sprite rumah (assets/placeholder/building.png, 8 frame) dan ladang (farm.png, 8 frame).
+## Tiap bangunan memilih satu varian acak dari daftar ini saat muncul.
+## Rumah: hanya frame yang pintunya menghadap kanan-bawah (frame 3/5/7 adalah cermin dari 1/4/6),
+## karena arah hadap kiri-bawah dibuat dengan flip.
+@export var house_frames: Array[int] = [0, 1, 2, 4, 6]
+## Ladang: frame yang jelas terlihat sebagai ladang (tanah olahan & tanaman).
+@export var farm_frames: Array[int] = [1, 2, 3, 4]
+
+var house_frame: int = 1
+var farm_frame: int = 4
 
 @onready var rumah: Sprite2D = $Rumah
 @onready var ladang: Sprite2D = $Ladang
@@ -45,6 +51,10 @@ func setup(c: Vector2i, t: int) -> void:
 	type = t
 	max_water = TYPE_DATA[t]["max_water"]
 	water = max_water
+	if not house_frames.is_empty():
+		house_frame = house_frames.pick_random()
+	if not farm_frames.is_empty():
+		farm_frame = farm_frames.pick_random()
 
 func _ready() -> void:
 	_refresh()
